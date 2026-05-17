@@ -242,7 +242,9 @@ Layer 3 uses `typeform/distilbert-base-uncased-mnli` as a **zero-shot classifier
 
 | Model | HuggingFace URL | Description |
 |---|---|---|
+| Layer 1 (Input Firewall) | [MBilal-72/layer1_firewall_adversarial_defense](https://huggingface.co/MBilal-72/layer1_firewall_adversarial_defense) | Fine-tuned DistilBERT binary classifier |
 | Layer 2 (Secured) | [MBilal-72/tinyllama-adversarial-defense](https://huggingface.co/MBilal-72/tinyllama-adversarial-defense) | Merged QLoRA adapter + base TinyLlama |
+| Layer 3 (Output Validator) | [typeform/distilbert-base-uncased-mnli](https://huggingface.co/typeform/distilbert-base-uncased-mnli) | Pre-trained MNLI zero-shot semantic classifier |
 
 ---
 
