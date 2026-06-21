@@ -280,9 +280,12 @@ accelerate>=1.0
 
 ## 👨‍💻 Author
 
-**Muhammad Bilal**
+**Bilal Ashraf**
+**M. Uzair Alvi**
+**Zoha Salman**
+
 Final Year Project — BSIT, 8th Semester
-Department of Computer Science
+Department of Information Technology
 
 HuggingFace: [@MBilal-72](https://huggingface.co/MBilal-72)
 
